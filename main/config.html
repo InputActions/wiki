@@ -272,6 +272,7 @@
 <li class="toctree-l1 has-children"><a class="reference internal" href="actions/index.html">Actions</a><input aria-label="Toggle navigation of Actions" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="actions/activate-window.html">Activate window</a></li>
 <li class="toctree-l2"><a class="reference internal" href="actions/command.html">Command</a></li>
+<li class="toctree-l2"><a class="reference internal" href="actions/context-menu.html">Context menu</a></li>
 <li class="toctree-l2"><a class="reference internal" href="actions/function.html">Function</a></li>
 <li class="toctree-l2"><a class="reference internal" href="actions/input.html">Input</a></li>
 <li class="toctree-l2"><a class="reference internal" href="actions/plasma-shortcut.html">Plasma shortcut</a></li>
@@ -290,6 +291,7 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="variables.html">Variables</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overlay.html">Overlay</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Scripting</span></p>
 <ul>
@@ -554,7 +556,7 @@ deprecated features and unused properties.</p>
 <td></td>
 </tr>
 <tr class="row-even"><td><p>overlay</p></td>
-<td><p><em><a class="reference internal" href="#overlay"><span class="std std-ref">Overlay</span></a></em></p></td>
+<td><p><em><a class="reference internal" href="overlay.html"><span class="doc std std-doc">Overlay</span></a></em></p></td>
 <td></td>
 <td></td>
 </tr>
@@ -600,32 +602,6 @@ deprecated features and unused properties.</p>
 <tr class="row-odd"><td><p>speed</p></td>
 <td><p><em><a class="reference internal" href="#speed"><span class="std std-ref">Speed</span></a></em></p></td>
 <td><p>Settings for how motion trigger speed is determined.</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-<section id="overlay">
-<h3>Overlay<a class="headerlink" href="#overlay" title="Link to this heading">¶</a></h3>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>On Plasma the overlay window will resize itself to avoid the window open animation. When using a script/plugin that animates windows, it may be necessary to
-add the <code class="docutils literal notranslate"><span class="pre">inputactions-overlay</span></code> class to the blacklist.</p>
-</div>
-<div class="table-wrapper docutils container">
-<table class="docutils align-default">
-<thead>
-<tr class="row-odd"><th class="head"><p>Property</p></th>
-<th class="head"><p>Type</p></th>
-<th class="head"><p>Description</p></th>
-<th class="head"><p>Default</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p>mouse_stroke.enable</p></td>
-<td><p><em>bool</em></p></td>
-<td><p>Whether to enable the overlay for mouse stroke triggers.</p></td>
-<td><p><code class="docutils literal notranslate"><span class="pre">false</span></code></p></td>
 </tr>
 </tbody>
 </table>
@@ -772,7 +748,6 @@ add the <code class="docutils literal notranslate"><span class="pre">inputaction
 <li><a class="reference internal" href="#structure">Structure</a><ul>
 <li><a class="reference internal" href="#root">Root</a></li>
 <li><a class="reference internal" href="#eventhandler">EventHandler</a></li>
-<li><a class="reference internal" href="#overlay">Overlay</a></li>
 <li><a class="reference internal" href="#speed">Speed</a></li>
 </ul>
 </li>

@@ -22,6 +22,7 @@ Devices <devices/index>
 Actions <actions/index>
 Conditions <conditions/index>
 Variables <variables>
+Overlay <overlay>
 ```
 
 ```{toctree}

@@ -1,8 +1,8 @@
 # Action
 :::{list-table}
 * - **Inherited by**
-  - [](/actions/activate-window), [](/actions/groups/index), [](/actions/command), [](/actions/function), [](/actions/input), [](/actions/plasma-shortcut),
-    [](/actions/replace-text), [](/actions/sleep)
+  - [](/actions/activate-window), [](/actions/groups/index), [](/actions/command), [](/actions/context-menu), [](/actions/function), [](/actions/input),
+    [](/actions/plasma-shortcut), [](/actions/replace-text), [](/actions/sleep)
 :::
 
 ## Configuration
@@ -22,6 +22,24 @@ Unlike triggers, action types are determined by the presence of required propert
   - Must be satisfied in order for the action to be executed.
   -
 
+* - limit
+  - *uint*
+  - How many times the action can be executed during a trigger.
+
+    ``0`` - no limit
+  - ``0``
+:::
+
+Actions assigned to a [](/trigger.md) (excluding actions in an [](/actions/groups/index) or a [](/actions/context-menu)) have the following properties in
+addition to the ones listed above:
+:::{list-table}
+:header-rows: 1
+
+* - Property
+  - Type
+  - Description
+  - Default
+
 * - conflicting
   - *bool*
   - Whether this action can activate [trigger conflict resolution](<project:/trigger.md#conflict-resolution>).
@@ -40,13 +58,6 @@ Unlike triggers, action types are determined by the presence of required propert
     ``number`` - Execute when total delta is positive and is equal to or larger than ``number``
 
     ``-number`` - Execute when total delta is negative and is equal to or smaller than ``number``
-  - ``0``
-
-* - limit
-  - *uint*
-  - How many times the action can be executed during a trigger.
-
-    ``0`` - no limit
   - ``0``
 
 * - on
@@ -85,6 +96,7 @@ Update actions assigned to the ``actions`` property of a bidirectional trigger:
 
 Activate window <activate-window>
 Command <command>
+Context menu <context-menu>
 Function <function>
 Input <input>
 Plasma shortcut <plasma-shortcut>
